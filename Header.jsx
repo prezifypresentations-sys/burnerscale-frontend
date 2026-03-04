@@ -7,7 +7,7 @@ export default function Header() {
         <a href="/home">Home</a>
         <a href="/about">About</a>
         {/* The bug is on the next line! */}
-        <a href="/sign-in" className="login-button">Login</a> 
+        <a href="/login" className="login-button">Login</a> 
       </nav>
     </header>
   );
